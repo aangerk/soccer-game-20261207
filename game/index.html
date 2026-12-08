@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Strikers — Make.fun Cup</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0b1e13;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    overflow: hidden;
+  }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; border-radius: 6px;
+    box-shadow: 0 0 60px rgba(0,0,0,.65); background: #1d7a38; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+    color: #9fd6a8; font-size: 12px; letter-spacing: .4px; user-select: none;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">Move: WASD / Arrow keys &nbsp;·&nbsp; Shoot: SPACE (hold to charge) &nbsp;·&nbsp; Pass: X &nbsp;·&nbsp; Pause: P &nbsp;·&nbsp; Restart: R &nbsp;·&nbsp; Mute: M</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
